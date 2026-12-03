@@ -8,8 +8,8 @@
 const APP = {
 
   // ---------- About your app ----------
-  title: "CHANGE_ME: your app's name",
-  purpose: "CHANGE_ME: one sentence. Who is it for, and what does it help them decide?",
+  title: "Fruit Sorter",
+  purpose: "This app helps shoppers identify different types of fruit.",
 
   // ---------- Test mode ----------
   // true  = while you test (Project 3 Part 3). Your features are hidden, and
@@ -37,10 +37,10 @@ const APP = {
 
   // Guide the user: tell them when the picture is too dark or too blurry.
   // Detection apps also say "Move closer" when the objects look very small.
-  guide: { on: false, tooDarkBelow: 60, tooBlurryBelow: 40, moveCloserBelow: 0.02 },
+  guide: { on: true, tooDarkBelow: 60, tooBlurryBelow: 40, moveCloserBelow: 0.02 },
 
   // Best photo: keep the best picture so far (highest confidence), with a Save button.
-  bestPhoto: { on: false },
+  bestPhoto: { on: true },
 
   // ---------- Classification only ----------
 
