@@ -1,0 +1,18 @@
+{
+  "task": "classification",
+  "base_model": "MobileNetV2 (ImageNet, ONNX Model Zoo) + 1 trained layer: Fruit sorter sample",
+  "image_size": 224,
+  "resize": "pad",
+  "pad_color": [
+    0,
+    0,
+    0
+  ],
+  "input": "RGB pixels 0-255",
+  "classes": [
+    "apple",
+    "banana",
+    "lemon",
+    "orange"
+  ]
+}
